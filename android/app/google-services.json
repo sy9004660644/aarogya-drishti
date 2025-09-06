@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876441601134",
+    "project_id": "aarogya-drishti",
+    "storage_bucket": "aarogya-drishti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876441601134:android:c8f5fddc08fcfa22cc127f",
+        "android_client_info": {
+          "package_name": "com.example.saurabh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmj6TUyTtku-Or3jLbQohl-XgU_8-pLs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
